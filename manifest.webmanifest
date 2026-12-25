@@ -1,0 +1,1 @@
+{"name": "ZEMZEM Bac", "short_name": "ZEMZEM Bac", "lang": "ar", "dir": "rtl", "start_url": "./", "display": "standalone", "background_color": "#f6efe0", "theme_color": "#0b4f6c", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable"}]}
